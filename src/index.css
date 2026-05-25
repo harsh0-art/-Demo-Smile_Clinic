@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-medical-primary: #0d9488;
+  --color-medical-secondary: #0f172a;
+  --color-medical-accent: #38bdf8;
+  --color-medical-bg: #f8fafc;
+}
+
+@layer base {
+  body {
+    @apply bg-medical-bg text-medical-secondary antialiased;
+  }
+}
+
+.medical-gradient {
+  background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}

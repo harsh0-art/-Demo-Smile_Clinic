@@ -1,0 +1,6 @@
+{
+  "name": "SmileCare Dental Clinic - Surat",
+  "description": "Professional dental healthcare in Surat focused on trust, hygiene, and expert treatments including root canal, braces, implants, and emergency care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
